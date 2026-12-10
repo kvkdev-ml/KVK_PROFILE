@@ -4,7 +4,7 @@ import os
 app = Flask(__name__)
 CORS(app=app)
 route_dict = {
-    "/": "portfolio.html",
+    "/": "kvk.html",
     "/KVK": "portfolio.html",
     "/download_resume": "error.html",
     "/projects/ML": "ml.html",
@@ -21,4 +21,4 @@ def page(path):
 def resume():
     return send_file(path_or_file=rf'{os.getcwd()}/static/K Vishal Kumar Resume.pdf',download_name='K Vishal Kumar.pdf')
 if __name__=='__main__':
-    app.run(debug=True)
+    app.run()

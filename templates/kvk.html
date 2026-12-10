@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Engineer HQ — Interactive Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="e2e7ac2c720e6cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'amber-gold': '#FAA629',
+                        'terracotta': '#E8643F',
+                        'emerald-chai': '#2F8A63',
+                        'mint-glow': '#4FD6A8',
+                        'warm-cream': '#FFF7E3',
+                        'parchment': '#F3EEDB',
+                        'charcoal-ink': '#141414',
+                        'navy-lab': '#1B2338',
+                        'plum-lounge': '#2B1F3D',
+                        'sage-room': '#D9EBE2',
+                        'blush-studio': '#FFE3EC',
+                        'light-primary': '#855300',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#FAA629',
+                        'light-on-primary-container': '#2A1700',
+                        'light-secondary': '#2F8A63',
+                        'light-on-secondary': '#0F0F0F',
+                        'light-secondary-container': '#D9EBE2',
+                        'light-on-secondary-container': '#0F3826',
+                        'light-tertiary': '#006687',
+                        'light-on-tertiary': '#FFFFFF',
+                        'light-tertiary-container': '#C1E8FF',
+                        'light-on-tertiary-container': '#001E2B',
+                        'light-error': '#BA1A1A',
+                        'light-on-error': '#FFFFFF',
+                        'light-background': '#FFF8F4',
+                        'light-on-background': '#141414',
+                        'light-surface': '#FFF7E3',
+                        'light-surface-container-low': '#FFF1E5',
+                        'light-surface-container': '#F3EEDB',
+                        'light-surface-container-high': '#EFE0D2',
+                        'light-on-surface': '#141414',
+                        'light-on-surface-variant': '#534434',
+                        'light-outline': '#141414',
+                        'light-outline-variant': '#D8C3AE',
+                        'dark-primary': '#FAA629',
+                        'dark-on-primary': '#2A1700',
+                        'dark-primary-container': '#855300',
+                        'dark-on-primary-container': '#FFEEDE',
+                        'dark-secondary': '#4FD6A8',
+                        'dark-on-secondary': '#00281B',
+                        'dark-secondary-container': '#1F6146',
+                        'dark-on-secondary-container': '#D9EBE2',
+                        'dark-tertiary': '#9BDCFF',
+                        'dark-on-tertiary': '#003548',
+                        'dark-error': '#FFB4AB',
+                        'dark-on-error': '#690005',
+                        'dark-background': '#141414',
+                        'dark-on-background': '#FFF7E3',
+                        'dark-surface': '#1C1A17',
+                        'dark-surface-container-low': '#221A12',
+                        'dark-surface-container': '#26211B',
+                        'dark-surface-container-high': '#312920',
+                        'dark-on-surface': '#FFF7E3',
+                        'dark-on-surface-variant': '#D8C3AE',
+                        'dark-outline': '#FAA629',
+                        'dark-outline-variant': '#534434',
+                    },
+                    borderRadius: {
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '24px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '16px',
+                        'gutter-lg': '24px',
+                        'gutter-xl': '32px',
+                        'section': '48px',
+                        'page-margin': '24px',
+                    },
+                    fontFamily: {
+                        'display': ['"Pixelify Sans"', 'sans-serif'],
+                        'headline': ['"Pixelify Sans"', 'sans-serif'],
+                        'title': ['"Pixelify Sans"', 'sans-serif'],
+                        'body': ['"Instrument Sans"', 'sans-serif'],
+                        'label': ['"Instrument Sans"', 'sans-serif'],
+                        'script': ['"Sacramento"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+                        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+                        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+                        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+                        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+                        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+                        'script-neon': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+                    },
+                    transitionDuration: {
+                        'button-press': '90ms',
+                        'modal-enter': '200ms',
+                        'modal-exit': '140ms',
+                    },
+                    transitionDelay: {
+                        'button-press': '0ms',
+                        'modal-enter': '0ms',
+                        'modal-exit': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'button-press': 'ease-out',
+                        'modal-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                        'modal-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Sacramento&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        @keyframes floatBob {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+
+        @keyframes steamRise {
+            0% {
+                transform: translateY(0px);
+                opacity: 0.85;
+            }
+
+            100% {
+                transform: translateY(-8px);
+                opacity: 0.15;
+            }
+        }
+
+        @keyframes coinPulse {
+
+            0%,
+            100% {
+                transform: translateY(0px) scale(1);
+            }
+
+            50% {
+                transform: translateY(-3px) scale(1.06);
+            }
+        }
+
+        .anim-bob {
+            animation: floatBob 2.8s ease-in-out infinite;
+        }
+
+        .anim-steam {
+            animation: steamRise 2.2s ease-in-out infinite;
+        }
+
+        .anim-coin {
+            animation: coinPulse 2.1s ease-in-out infinite;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .anim-bob,
+            .anim-steam,
+            .anim-coin {
+                animation: none !important;
+            }
+        }
+
+        .pixel-grid-bg {
+            background-image:
+                linear-gradient(to right, rgba(250, 166, 41, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(250, 166, 41, 0.05) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .brick-pattern {
+            background-image:
+                linear-gradient(90deg, rgba(20, 20, 20, 0.22) 2px, transparent 2px),
+                linear-gradient(rgba(20, 20, 20, 0.22) 2px, transparent 2px);
+            background-size: 24px 12px;
+        }
+
+        .neon-text-glow {
+            text-shadow: 0 0 8px rgba(250, 166, 41, 0.75), 0 0 18px rgba(232, 100, 63, 0.55);
+        }
+    </style>
+</head>
+
+<body class="bg-charcoal-ink text-warm-cream font-body antialiased selection:bg-amber-gold selection:text-charcoal-ink">
+
+    <div class="min-h-[1024px] flex flex-col pixel-grid-bg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+        <!-- Top Fixed-Style HUD Bar -->
+        <header class="sticky top-0 z-40 bg-charcoal-ink/95 border-b-4 border-amber-gold/30 px-gutter-lg py-gutter-md">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+                <!-- Left Identity Chip -->
+                <button type="button" onclick="openModal(&#39;focus&#39;)" data-component-id="chip-with-icon"
+                    data-component-type="chip" data-component-variant="with-icon"
+                    class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-full shadow-[0_3px_0_#000000] hover:bg-parchment active:translate-y-0.5 transition-transform duration-button-press">
+                    <span class="w-3 h-3 rounded-full bg-emerald-chai border border-charcoal-ink shrink-0"
+                        aria-hidden="true"></span>
+                    <span class="font-headline text-label-lg text-charcoal-ink"
+                        data-design-text-token="label-lg">Backend AI Engineer</span>
+                    <span class="font-body text-label-sm text-light-on-surface-variant hidden sm:inline"
+                        data-design-text-token="label-sm">· HQ Tour</span>
+                </button>
+
+                <!-- Right HUD Actions -->
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <!-- Collectible Counter -->
+                    <button type="button" id="factsHudBtn" onclick="openModal(&#39;facts&#39;)"
+                        class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-dark-surface-container-high text-warm-cream border-2 border-amber-gold rounded-DEFAULT shadow-[0_3px_0_#000000] hover:bg-dark-surface-container active:translate-y-0.5 transition-transform duration-button-press"
+                        aria-label="Engineering facts discovered">
+                        <svg width="16" height="16" viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true">
+                            <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                            <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                            <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                            <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                        </svg>
+                        <span id="coinCounterText" class="font-headline text-label-lg tabular-nums text-amber-gold"
+                            data-design-text-token="label-lg">0/6</span>
+                    </button>
+
+                    <!-- Primary Stack Board CTA -->
+                    <button type="button" onclick="openModal(&#39;stack&#39;)" data-component-id="button-primary"
+                        data-component-type="button" data-component-variant="primary"
+                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-xs bg-amber-gold text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT shadow-[0_4px_0_#000000] hover:brightness-105 active:translate-y-0.5 active:shadow-[0_2px_0_#000000] transition-transform duration-button-press ease-button-press">
+                        <span class="font-headline text-label-lg" data-design-text-token="label-lg">Stack Board
+                            (10)</span>
+                    </button>
+
+                    <!-- Quick Projects CTA -->
+                    <button type="button" onclick="openModal(&#39;projects&#39;)" data-component-id="button-secondary"
+                        data-component-type="button" data-component-variant="secondary"
+                        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-xs bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT shadow-[0_4px_0_#000000] hover:bg-parchment active:translate-y-0.5 active:shadow-[0_2px_0_#000000] transition-transform duration-button-press ease-button-press">
+                        <span class="font-headline text-label-lg" data-design-text-token="label-lg">Projects (3)</span>
+                    </button>
+
+                    <a href="/KVK">
+                        <button type="button" onclick="openModal(&#39;stack&#39;)" data-component-id="button-primary"
+                            data-component-type="button" data-component-variant="primary"
+                            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-xs bg-amber-gold text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT shadow-[0_4px_0_#000000] hover:brightness-105 active:translate-y-0.5 active:shadow-[0_2px_0_#000000] transition-transform duration-button-press ease-button-press">
+                            <span class="font-headline text-label-lg" data-design-text-token="label-lg">Headquarters-KVK</span>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Interactive HQ Stage -->
+        <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg pb-24 flex flex-col gap-gutter-lg">
+
+            <!-- Top Wall: String Lights + Tech Stack Pinboard + Neon Wall Sign -->
+            <section aria-label="HQ North Wall"
+                class="relative bg-dark-surface-container-low border-4 border-charcoal-ink rounded-lg p-gutter-lg shadow-[0_6px_0_#000000] overflow-hidden">
+                <!-- String Lights Bar -->
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md px-gutter-sm"
+                    aria-hidden="true">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-warm-cream shadow-[0_2px_8px_#FFF7E3]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-mint-glow shadow-[0_2px_8px_#4FD6A8]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-warm-cream shadow-[0_2px_8px_#FFF7E3]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-mint-glow shadow-[0_2px_8px_#4FD6A8]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-warm-cream shadow-[0_2px_8px_#FFF7E3]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-gold shadow-[0_2px_8px_#FAA629]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-mint-glow shadow-[0_2px_8px_#4FD6A8]"></span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+                    <!-- Left: Wall Bookshelf + Guide Mascot -->
+                    <div class="lg:col-span-3 flex items-center justify-between lg:justify-start gap-gutter-md">
+                        <!-- Pixel Guide Mascot -->
+                        <button type="button" onclick="openModal(&#39;guide&#39;)"
+                            class="group relative flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-md hover:bg-dark-surface-container transition-colors cursor-pointer"
+                            aria-label="HQ Guide Bot. Click for a quick tour.">
+                            <div class="anim-bob">
+                                <svg width="52" height="52" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="4" y="2" width="8" height="2" fill="#FAA629"></rect>
+                                    <rect x="3" y="4" width="10" height="7" fill="#FAA629"></rect>
+                                    <rect x="2" y="6" width="12" height="4" fill="#FAA629"></rect>
+                                    <rect x="4" y="5" width="8" height="4" fill="#141414"></rect>
+                                    <rect x="5" y="6" width="2" height="2" fill="#4FD6A8"></rect>
+                                    <rect x="9" y="6" width="2" height="2" fill="#4FD6A8"></rect>
+                                    <rect x="5" y="11" width="2" height="2" fill="#E8643F"></rect>
+                                    <rect x="9" y="11" width="2" height="2" fill="#E8643F"></rect>
+                                    <rect x="7" y="1" width="2" height="1" fill="#4FD6A8"></rect>
+                                </svg>
+                            </div>
+                            <span
+                                class="px-gutter-sm py-0.5 bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-full font-headline text-label-sm shadow-[0_2px_0_#000000]">
+                                Psst, tap me
+                            </span>
+                        </button>
+
+                        <!-- Wall Bookshelf -->
+                        <div
+                            class="hidden sm:flex flex-col gap-gutter-xs bg-dark-surface-container border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm">
+                            <div class="flex items-end gap-1 h-8 px-1 border-b-4 border-light-on-surface-variant">
+                                <span class="w-2.5 h-7 bg-terracotta border border-charcoal-ink"></span>
+                                <span class="w-3 h-6 bg-mint-glow border border-charcoal-ink"></span>
+                                <span class="w-2.5 h-7 bg-amber-gold border border-charcoal-ink"></span>
+                                <span class="w-3 h-5 bg-blush-studio border border-charcoal-ink"></span>
+                                <span class="w-2.5 h-7 bg-emerald-chai border border-charcoal-ink"></span>
+                            </div>
+                            <span class="font-headline text-label-sm text-dark-on-surface-variant text-center">ML &amp;
+                                Systems</span>
+                        </div>
+                    </div>
+
+                    <!-- Center: Interactive Cork Tech Stack Pinboard -->
+                    <div class="lg:col-span-6">
+                        <button type="button" onclick="openModal(&#39;stack&#39;)"
+                            class="w-full text-left bg-light-surface-container-high border-4 border-charcoal-ink rounded-md p-gutter-md shadow-[4px_4px_0_#000000] hover:-translate-y-0.5 transition-transform duration-button-press cursor-pointer"
+                            aria-label="Open the full Tech Stack Board">
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm mb-gutter-sm">
+                                <div
+                                    class="bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm -rotate-1 shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">Python &amp; SQL</p>
+                                    <p class="font-body text-label-sm text-light-on-surface-variant">Backend &amp; Data
+                                    </p>
+                                </div>
+                                <div
+                                    class="bg-amber-gold/40 text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">LangGraph</p>
+                                    <p class="font-body text-label-sm text-charcoal-ink">Agent Workflows</p>
+                                </div>
+                                <div
+                                    class="bg-blush-studio text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm rotate-1 shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">FastAPI &amp; Flask</p>
+                                    <p class="font-body text-label-sm text-charcoal-ink">REST &amp; JWT Auth</p>
+                                </div>
+                                <div
+                                    class="bg-sage-room text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm -rotate-1 shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">RAG &amp; Vectors</p>
+                                    <p class="font-body text-label-sm text-charcoal-ink">Pinecone · Chroma</p>
+                                </div>
+                                <div
+                                    class="bg-parchment text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">Ollama &amp; GGUF</p>
+                                    <p class="font-body text-label-sm text-light-on-surface-variant">Local LLMs</p>
+                                </div>
+                                <div
+                                    class="bg-terracotta/30 text-charcoal-ink border-2 border-charcoal-ink p-gutter-sm rounded-sm rotate-1 shadow-[2px_2px_0_#141414]">
+                                    <p class="font-headline text-label-lg">PyTorch &amp; YOLO</p>
+                                    <p class="font-body text-label-sm text-charcoal-ink">Vision &amp; Deep ML</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-center justify-between pt-gutter-xs border-t-2 border-charcoal-ink/20">
+                                <span class="font-headline text-title-md text-charcoal-ink">Tech Stack Board: 10 skill
+                                    domains</span>
+                                <span class="font-headline text-label-lg text-light-primary">Click to inspect →</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right: Neon Sign + Potted Plants -->
+                    <div
+                        class="lg:col-span-3 flex flex-col items-center justify-center gap-gutter-sm bg-charcoal-ink border-2 border-dark-outline-variant rounded-md p-gutter-md">
+                        <p
+                            class="font-script text-script-neon text-amber-gold neon-text-glow text-center leading-tight">
+                            Build What<br>Matters
+                        </p>
+                        <span class="font-headline text-label-sm text-mint-glow">AI Systems · Backend · LLMs</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 1 of Rooms: Chai & Core Concepts | Architect's Lounge (Primary Focus) | Agentic AI & Local LLM Studio -->
+            <section aria-label="HQ Upper Floor Rooms" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+
+                <!-- Room 1: Chai & Core Concepts Bar (3 cols) -->
+                <article
+                    class="md:col-span-3 relative bg-parchment text-charcoal-ink border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <!-- Wooden Chai Counter -->
+                    <div
+                        class="bg-light-on-surface-variant border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm flex items-center justify-between">
+                        <div class="flex items-center gap-gutter-sm">
+                            <button type="button" onclick="brewChai()"
+                                class="relative flex items-center justify-center w-10 h-10 bg-warm-cream border-2 border-charcoal-ink rounded-DEFAULT hover:scale-105 transition-transform cursor-pointer"
+                                aria-label="Tap to brew cutting chai" title="Brew cutting chai">
+                                <span class="anim-steam absolute -top-3 text-label-sm font-headline text-warm-cream"
+                                    aria-hidden="true">∿∿</span>
+                                <svg width="20" height="20" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="3" width="5" height="6" fill="#E8643F"></rect>
+                                    <rect x="7" y="4" width="2" height="3" fill="#141414"></rect>
+                                    <rect x="3" y="4" width="3" height="2" fill="#FAA629"></rect>
+                                </svg>
+                            </button>
+                            <span class="font-headline text-label-sm text-warm-cream">Chai Counter</span>
+                        </div>
+                        <button type="button"
+                            onclick="collectCoin(this, &#39;Python &amp; SQL Core&#39;, &#39;Advanced Python for backend APIs, AI/ML pipelines, automation, and relational SQL schema design.&#39;)"
+                            class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                            aria-label="Collect Python and SQL engineering fact">
+                            <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                aria-hidden="true">
+                                <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Dialogue Bubbles + Pixel Folks -->
+                    <div class="flex flex-col gap-gutter-sm my-auto">
+                        <div
+                            class="self-start bg-warm-cream border-2 border-charcoal-ink rounded-DEFAULT px-gutter-sm py-1 shadow-[2px_2px_0_#141414]">
+                            <p class="font-headline text-label-sm text-charcoal-ink">Python or FastAPI?</p>
+                        </div>
+                        <div class="flex items-center justify-center gap-gutter-md py-gutter-xs">
+                            <svg width="36" height="44" viewBox="0 0 12 16" shape-rendering="crispEdges"
+                                aria-hidden="true">
+                                <rect x="3" y="1" width="6" height="4" fill="#141414"></rect>
+                                <rect x="4" y="3" width="4" height="3" fill="#FFD18A"></rect>
+                                <rect x="2" y="6" width="8" height="6" fill="#2F8A63"></rect>
+                                <rect x="3" y="12" width="2" height="3" fill="#141414"></rect>
+                                <rect x="7" y="12" width="2" height="3" fill="#141414"></rect>
+                            </svg>
+                            <div
+                                class="w-16 h-8 bg-warm-cream border-2 border-charcoal-ink rounded-DEFAULT flex items-center justify-center">
+                                <span class="font-headline text-label-sm text-charcoal-ink">DSA</span>
+                            </div>
+                        </div>
+                        <div
+                            class="self-end bg-warm-cream border-2 border-charcoal-ink rounded-DEFAULT px-gutter-sm py-1 shadow-[2px_2px_0_#141414]">
+                            <p class="font-headline text-label-sm text-charcoal-ink">Both. Clean APIs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Room Plaque -->
+                    <button type="button" onclick="openModal(&#39;core&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-charcoal-ink text-warm-cream border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:bg-amber-gold hover:text-charcoal-ink transition-colors cursor-pointer flex items-center justify-between">
+                        <span>Core &amp; Languages</span>
+                        <span class="px-2 py-0.5 bg-amber-gold text-charcoal-ink rounded-full text-label-sm">13</span>
+                    </button>
+                </article>
+
+                <!-- Room 2: Primary Focus Lounge (Plum Lounge, 4 cols) -->
+                <article
+                    class="md:col-span-4 relative bg-plum-lounge text-warm-cream border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <!-- Backwall + Turntable -->
+                    <div
+                        class="flex items-center justify-between bg-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm">
+                        <span class="font-headline text-label-lg text-amber-gold">Architect&#39;s Lounge</span>
+                        <div class="flex items-center gap-gutter-xs">
+                            <span class="w-5 h-5 rounded-full bg-charcoal-ink border-2 border-amber-gold inline-block"
+                                aria-hidden="true"></span>
+                            <span class="font-body text-label-sm text-warm-cream/80">Focus Mode</span>
+                        </div>
+                    </div>
+
+                    <!-- Center Sofa & Pixel Avatar -->
+                    <div class="flex flex-col items-center justify-center gap-gutter-sm my-auto">
+                        <button type="button" onclick="openModal(&#39;focus&#39;)"
+                            class="group flex flex-col items-center gap-gutter-xs cursor-pointer"
+                            aria-label="Inspect Primary Technical Focus">
+                            <div
+                                class="anim-bob bg-terracotta border-2 border-charcoal-ink rounded-md px-gutter-lg py-gutter-sm shadow-[0_4px_0_#141414] flex items-center gap-gutter-md group-hover:brightness-105">
+                                <svg width="40" height="48" viewBox="0 0 12 16" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="3" y="1" width="6" height="3" fill="#141414"></rect>
+                                    <rect x="3" y="4" width="6" height="3" fill="#FFD18A"></rect>
+                                    <rect x="4" y="5" width="1" height="1" fill="#141414"></rect>
+                                    <rect x="7" y="5" width="1" height="1" fill="#141414"></rect>
+                                    <rect x="2" y="7" width="8" height="6" fill="#FAA629"></rect>
+                                    <rect x="3" y="13" width="2" height="3" fill="#141414"></rect>
+                                    <rect x="7" y="13" width="2" height="3" fill="#141414"></rect>
+                                </svg>
+                                <div class="text-left">
+                                    <p class="font-headline text-title-md text-charcoal-ink">Backend AI Engineer</p>
+                                    <p class="font-body text-label-sm text-charcoal-ink">LLMs · Agents · APIs</p>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="flex items-center gap-gutter-md">
+                            <button type="button"
+                                onclick="collectCoin(this, &#39;Primary Technical Focus&#39;, &#39;Backend AI Engineering, LLM Applications, Agentic AI, Machine Learning, API Development, and AI Automation.&#39;)"
+                                class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                                aria-label="Collect Primary Focus fact">
+                                <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                    <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                    <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                    <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                                </svg>
+                            </button>
+                            <span class="font-body text-label-sm text-warm-cream/85">Tap lounge to view focus</span>
+                        </div>
+                    </div>
+
+                    <!-- Room Plaque -->
+                    <button type="button" onclick="openModal(&#39;focus&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:bg-amber-gold transition-colors cursor-pointer flex items-center justify-between">
+                        <span>Primary Technical Focus</span>
+                        <span class="px-2 py-0.5 bg-terracotta text-charcoal-ink rounded-full text-label-sm">6</span>
+                    </button>
+                </article>
+
+                <!-- Room 3: Agentic AI & Local LLM Studio (Blush Studio, 5 cols) -->
+                <article
+                    class="md:col-span-5 relative bg-blush-studio text-charcoal-ink border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <!-- Studio Top Bar -->
+                    <div
+                        class="flex items-center justify-between bg-charcoal-ink text-warm-cream border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm">
+                        <span class="font-headline text-label-lg text-mint-glow">Agentic AI &amp; Local LLM
+                            Studio</span>
+                        <div class="flex items-center gap-1">
+                            <span
+                                class="px-2 py-0.5 bg-amber-gold text-charcoal-ink rounded-sm font-headline text-label-sm">LangGraph</span>
+                            <span
+                                class="px-2 py-0.5 bg-mint-glow text-charcoal-ink rounded-sm font-headline text-label-sm">Ollama</span>
+                        </div>
+                    </div>
+
+                    <!-- Drafting Table + Beanbag + Model Shelf -->
+                    <div class="grid grid-cols-3 gap-gutter-sm items-center my-auto">
+                        <!-- Green Sofa / Agent Node -->
+                        <button type="button" onclick="openModal(&#39;agents&#39;)"
+                            class="bg-mint-glow text-charcoal-ink border-2 border-charcoal-ink rounded-md p-gutter-sm shadow-[0_3px_0_#141414] hover:brightness-105 cursor-pointer text-left">
+                            <p class="font-headline text-label-lg text-charcoal-ink">Agentic RAG</p>
+                            <p class="font-body text-label-sm text-charcoal-ink">Tool Calling</p>
+                        </button>
+
+                        <!-- Drafting Table -->
+                        <button type="button" onclick="openModal(&#39;agents&#39;)"
+                            class="bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-md p-gutter-sm shadow-[0_3px_0_#141414] hover:-translate-y-0.5 transition-transform cursor-pointer flex flex-col items-center gap-1">
+                            <svg width="36" height="24" viewBox="0 0 18 12" shape-rendering="crispEdges"
+                                aria-hidden="true">
+                                <rect x="1" y="4" width="4" height="4" fill="#E8643F"></rect>
+                                <rect x="7" y="4" width="4" height="4" fill="#FAA629"></rect>
+                                <rect x="13" y="4" width="4" height="4" fill="#2F8A63"></rect>
+                                <rect x="5" y="5" width="2" height="2" fill="#141414"></rect>
+                                <rect x="11" y="5" width="2" height="2" fill="#141414"></rect>
+                            </svg>
+                            <span class="font-headline text-label-sm">Multi-step Graph</span>
+                        </button>
+
+                        <!-- Beanbag / Local GGUF -->
+                        <div class="flex flex-col items-center gap-1">
+                            <button type="button" onclick="openModal(&#39;localllm&#39;)"
+                                class="w-full bg-amber-gold text-charcoal-ink border-2 border-charcoal-ink rounded-xl p-gutter-sm shadow-[0_3px_0_#141414] hover:brightness-105 cursor-pointer text-center">
+                                <p class="font-headline text-label-lg">GGUF &amp; SLMs</p>
+                                <p class="font-body text-label-sm">Quantization</p>
+                            </button>
+                            <button type="button"
+                                onclick="collectCoin(this, &#39;Local LLM &amp; GGUF&#39;, &#39;Hands-on experimentation with Ollama, Hugging Face models, GGUF quantization, and local inference optimization.&#39;)"
+                                class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                                aria-label="Collect Local LLM fact">
+                                <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                    <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                    <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                    <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room Plaque -->
+                    <button type="button" onclick="openModal(&#39;agents&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-charcoal-ink text-warm-cream border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:bg-amber-gold hover:text-charcoal-ink transition-colors cursor-pointer flex items-center justify-between">
+                        <span>Agents &amp; Local LLMs</span>
+                        <span class="px-2 py-0.5 bg-amber-gold text-charcoal-ink rounded-full text-label-sm">16</span>
+                    </button>
+                </article>
+            </section>
+
+            <!-- Row 2 of Rooms: Brick Steps & Cloud Tools | AyuRAI Healthcare Lab | Backend & Vector Vault -->
+            <section aria-label="HQ Lower Floor Rooms" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+
+                <!-- Room 4: Chill Steps & Cloud / Frontend (3 cols) -->
+                <article
+                    class="md:col-span-3 relative bg-warm-cream text-charcoal-ink border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <div
+                        class="brick-pattern bg-terracotta/90 border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm flex items-center justify-between">
+                        <span
+                            class="font-headline text-label-lg text-charcoal-ink bg-warm-cream/90 px-2 py-0.5 rounded-sm">The
+                            Chill Steps</span>
+                        <button type="button"
+                            onclick="collectCoin(this, &#39;Cloud &amp; Deployment&#39;, &#39;Shipping with Vercel, Docker, Git &amp; GitHub, Google Colab, Jupyter Notebook, and Google APIs.&#39;)"
+                            class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                            aria-label="Collect Cloud and Tools fact">
+                            <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                aria-hidden="true">
+                                <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Stepped Cushions + Office Cat -->
+                    <div class="flex flex-col gap-1.5 my-auto">
+                        <div
+                            class="h-6 bg-light-on-surface-variant/30 border-2 border-charcoal-ink rounded-sm flex items-center justify-between px-2">
+                            <span class="w-8 h-3 bg-terracotta border border-charcoal-ink rounded-sm"></span>
+                            <span class="font-headline text-label-sm">Docker · Git</span>
+                        </div>
+                        <div
+                            class="h-8 bg-light-on-surface-variant/20 border-2 border-charcoal-ink rounded-sm flex items-center justify-between px-2">
+                            <button type="button" onclick="petCat()"
+                                class="flex items-center gap-1.5 hover:scale-105 transition-transform cursor-pointer"
+                                aria-label="Byte the office cat. Tap to say hi.">
+                                <svg width="24" height="20" viewBox="0 0 12 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="1" width="2" height="2" fill="#141414"></rect>
+                                    <rect x="7" y="1" width="2" height="2" fill="#141414"></rect>
+                                    <rect x="2" y="3" width="7" height="5" fill="#FAA629"></rect>
+                                    <rect x="3" y="4" width="1" height="1" fill="#141414"></rect>
+                                    <rect x="7" y="4" width="1" height="1" fill="#141414"></rect>
+                                    <rect x="9" y="5" width="2" height="2" fill="#FAA629"></rect>
+                                </svg>
+                                <span
+                                    class="font-headline text-label-sm bg-warm-cream border border-charcoal-ink px-1.5 rounded-sm">Byte</span>
+                            </button>
+                            <span class="font-headline text-label-sm">Vercel · Jinja2</span>
+                        </div>
+                        <div
+                            class="h-6 bg-light-on-surface-variant/10 border-2 border-charcoal-ink rounded-sm flex items-center justify-between px-2">
+                            <span class="font-headline text-label-sm">HTML5 · CSS3 · JS</span>
+                            <span class="w-8 h-3 bg-emerald-chai border border-charcoal-ink rounded-sm"></span>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openModal(&#39;cloud&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-charcoal-ink text-warm-cream border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:bg-amber-gold hover:text-charcoal-ink transition-colors cursor-pointer flex items-center justify-between">
+                        <span>Frontend &amp; Cloud</span>
+                        <span class="px-2 py-0.5 bg-amber-gold text-charcoal-ink rounded-full text-label-sm">14</span>
+                    </button>
+                </article>
+
+                <!-- Room 5: AyuRAI Healthcare Lab (Sage Room, 4 cols) -->
+                <article
+                    class="md:col-span-4 relative bg-sage-room text-charcoal-ink border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <!-- Lab Header + Mini Bar Chart Screen -->
+                    <div
+                        class="flex items-center justify-between bg-mint-glow text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm">
+                        <span class="font-headline text-label-lg text-charcoal-ink">AyuRAI Healthcare Lab</span>
+                        <div class="flex items-end gap-1 h-5 bg-charcoal-ink px-2 py-1 rounded-sm" aria-hidden="true">
+                            <span class="w-1.5 h-2 bg-amber-gold"></span>
+                            <span class="w-1.5 h-3.5 bg-warm-cream"></span>
+                            <span class="w-1.5 h-2.5 bg-amber-gold"></span>
+                            <span class="w-1.5 h-4 bg-mint-glow"></span>
+                        </div>
+                    </div>
+
+                    <!-- Conference Table & Project Highlights -->
+                    <div class="flex flex-col gap-gutter-sm my-auto">
+                        <button type="button" onclick="openModal(&#39;ayurai&#39;)"
+                            class="bg-warm-cream border-2 border-charcoal-ink rounded-md p-gutter-md shadow-[3px_3px_0_#141414] hover:-translate-y-0.5 transition-transform text-left cursor-pointer">
+                            <div class="flex items-center justify-between gap-2 mb-1">
+                                <span class="font-headline text-title-md text-charcoal-ink">AyuRAI Assistant</span>
+                                <span
+                                    class="px-2 py-0.5 bg-mint-glow text-charcoal-ink rounded-full font-headline text-label-sm">Flagship</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant">
+                                LangChain + LangGraph RAG pipelines, structured symptom extraction &amp;
+                                MobileNetV3Large wound-image classification.
+                            </p>
+                        </button>
+
+                        <div class="flex items-center justify-between px-gutter-xs">
+                            <span class="font-headline text-label-sm text-charcoal-ink">Click card for full
+                                architecture</span>
+                            <button type="button"
+                                onclick="collectCoin(this, &#39;AyuRAI Vision + RAG&#39;, &#39;Combined MobileNetV3Large wound-image classification with LangGraph metadata-based RAG retrieval.&#39;)"
+                                class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                                aria-label="Collect AyuRAI fact">
+                                <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                    <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                    <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                    <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openModal(&#39;ayurai&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-charcoal-ink text-warm-cream border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:bg-amber-gold hover:text-charcoal-ink transition-colors cursor-pointer flex items-center justify-between">
+                        <span>AyuRAI Case Study</span>
+                        <span class="px-2 py-0.5 bg-mint-glow text-charcoal-ink rounded-full text-label-sm">AI</span>
+                    </button>
+                </article>
+
+                <!-- Room 6: Backend & Vector Vault (Engineering Navy, 5 cols) -->
+                <article
+                    class="md:col-span-5 relative bg-navy-lab text-warm-cream border-4 border-charcoal-ink rounded-lg p-gutter-md shadow-[0_6px_0_#000000] flex flex-col justify-between gap-gutter-md min-h-[290px]">
+                    <div
+                        class="flex items-center justify-between bg-light-on-surface-variant border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm">
+                        <span class="font-headline text-label-lg text-warm-cream">Engineering &amp; Vector Vault</span>
+                        <span class="font-headline text-label-sm text-mint-glow">FastAPI ⚡ Pinecone</span>
+                    </div>
+
+                    <!-- Dual Monitors + Architecture Whiteboard + Server Rack -->
+                    <div class="grid grid-cols-12 gap-gutter-sm items-center my-auto">
+                        <!-- Dual Code Monitors -->
+                        <button type="button" onclick="openModal(&#39;backend&#39;)"
+                            class="col-span-5 bg-charcoal-ink border-2 border-mint-glow/60 rounded-DEFAULT p-gutter-sm hover:border-amber-gold transition-colors cursor-pointer text-left">
+                            <div class="flex flex-col gap-1 mb-2" aria-hidden="true">
+                                <span class="block w-4/5 h-1 bg-warm-cream"></span>
+                                <span class="block w-3/5 h-1 bg-mint-glow"></span>
+                                <span class="block w-full h-1 bg-amber-gold"></span>
+                                <span class="block w-2/5 h-1 bg-mint-glow"></span>
+                            </div>
+                            <p class="font-headline text-label-sm text-warm-cream">FastAPI · JWT</p>
+                            <p class="font-body text-label-sm text-dark-on-surface-variant">REST &amp; Auth</p>
+                        </button>
+
+                        <!-- Architecture Whiteboard -->
+                        <button type="button" onclick="openModal(&#39;databases&#39;)"
+                            class="col-span-5 bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT p-gutter-sm hover:-translate-y-0.5 transition-transform cursor-pointer text-left">
+                            <div class="flex items-center gap-1 mb-1" aria-hidden="true">
+                                <span class="w-4 h-3 border-2 border-emerald-chai"></span>
+                                <span class="w-2 h-0.5 bg-charcoal-ink"></span>
+                                <span class="w-4 h-3 border-2 border-terracotta"></span>
+                                <span class="w-2 h-0.5 bg-charcoal-ink"></span>
+                                <span class="w-4 h-3 border-2 border-amber-gold"></span>
+                            </div>
+                            <p class="font-headline text-label-sm text-charcoal-ink">Vector Stores</p>
+                            <p class="font-body text-label-sm text-light-on-surface-variant">PG · Pinecone</p>
+                        </button>
+
+                        <!-- Server Rack + Coin -->
+                        <div class="col-span-2 flex flex-col items-center gap-gutter-xs">
+                            <div class="w-full h-16 bg-charcoal-ink border-2 border-amber-gold/50 rounded-sm p-1 flex flex-col justify-around"
+                                aria-hidden="true">
+                                <span class="block h-1 bg-mint-glow"></span>
+                                <span class="block h-1 bg-amber-gold"></span>
+                                <span class="block h-1 bg-mint-glow"></span>
+                            </div>
+                            <button type="button"
+                                onclick="collectCoin(this, &#39;AI Frameworks &amp; ML&#39;, &#39;LangChain, LangGraph, TensorFlow, Keras, PyTorch, Scikit-learn, Hugging Face, YOLO, OpenCV, Pydantic, Pandas, NumPy.&#39;)"
+                                class="anim-coin p-1 rounded-full hover:scale-110 transition-transform cursor-pointer"
+                                aria-label="Collect AI Frameworks fact">
+                                <svg width="22" height="22" viewBox="0 0 10 10" shape-rendering="crispEdges"
+                                    aria-hidden="true">
+                                    <rect x="2" y="1" width="6" height="8" fill="#FAA629"></rect>
+                                    <rect x="1" y="2" width="8" height="6" fill="#FAA629"></rect>
+                                    <rect x="3" y="2" width="4" height="6" fill="#FFF7E3"></rect>
+                                    <rect x="4" y="3" width="2" height="4" fill="#FAA629"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openModal(&#39;backend&#39;)"
+                        class="w-full py-gutter-xs px-gutter-md bg-amber-gold text-charcoal-ink border-2 border-charcoal-ink rounded-full font-headline text-title-md hover:brightness-105 transition-all cursor-pointer flex items-center justify-between">
+                        <span>Backend, ML &amp; Vector DBs</span>
+                        <span class="px-2 py-0.5 bg-charcoal-ink text-warm-cream rounded-full text-label-sm">39</span>
+                    </button>
+                </article>
+            </section>
+
+            <!-- Bottom Status / Quick Links Strip -->
+            <footer
+                class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t-2 border-dark-outline-variant/40 text-dark-on-surface-variant">
+                <p class="font-body text-body-sm">
+                    Click any room plaque, desk, or glowing coin to inspect skills, architectures, and shipped AI
+                    systems.
+                </p>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <button type="button" onclick="openModal(&#39;stack&#39;)"
+                        class="px-gutter-md py-1 bg-dark-surface-container border border-dark-outline-variant rounded-full font-headline text-label-sm text-warm-cream hover:border-amber-gold cursor-pointer">
+                        Full Tech Stack
+                    </button>
+                    <button type="button" onclick="openModal(&#39;projects&#39;)"
+                        class="px-gutter-md py-1 bg-dark-surface-container border border-dark-outline-variant rounded-full font-headline text-label-sm text-warm-cream hover:border-amber-gold cursor-pointer">
+                        Selected Experience
+                    </button>
+                    <button type="button" onclick="openModal(&#39;focus&#39;)"
+                        class="px-gutter-md py-1 bg-dark-surface-container border border-dark-outline-variant rounded-full font-headline text-label-sm text-warm-cream hover:border-amber-gold cursor-pointer">
+                        Primary Focus
+                    </button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Interactive Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden">
+        <div
+            class="bg-warm-cream text-charcoal-ink border-4 border-charcoal-ink rounded-md px-gutter-lg py-gutter-sm shadow-[4px_4px_0_#000000] flex items-center gap-gutter-md max-w-md">
+            <span class="font-headline text-title-md text-emerald-chai shrink-0" id="toastTitle">Fact!</span>
+            <span class="font-body text-body-sm text-charcoal-ink" id="toastBody"></span>
+        </div>
+    </div>
+
+    <!-- Standard Modal Dialog -->
+    <dialog id="hqModal" data-component-id="modal-standard" data-component-type="modal"
+        data-component-variant="standard" aria-labelledby="modalTitle" aria-describedby="modalSubtitle modalBody"
+        class="p-0 bg-warm-cream text-charcoal-ink border-4 border-charcoal-ink rounded-lg shadow-[8px_8px_0_#000000] max-w-3xl w-[92vw] max-h-[870px] backdrop:bg-charcoal-ink/75 open:flex open:flex-col"
+        data-stitch-vh="max-h-[870px]===max-h-[85vh]">
+        <header
+            class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b-2 border-charcoal-ink bg-amber-gold/25 shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+                <h2 id="modalTitle" class="font-headline text-headline-sm text-charcoal-ink"
+                    data-design-text-token="headline-sm">HQ Room</h2>
+                <p id="modalSubtitle" class="font-body text-body-sm text-light-on-surface-variant"
+                    data-design-text-token="body-sm">Details</p>
+            </div>
+            <button type="button" onclick="closeModal()" data-component-id="button-icon" data-component-type="button"
+                data-component-variant="icon" aria-label="Close dialog"
+                class="inline-flex items-center justify-center w-9 h-9 bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT shadow-[0_2px_0_#141414] hover:bg-parchment cursor-pointer shrink-0">
+                <span class="material-symbols-outlined text-title-md">close</span>
+            </button>
+        </header>
+
+        <div id="modalBody" class="p-gutter-lg overflow-y-auto flex-1 flex flex-col gap-gutter-md">
+            <!-- Populated dynamically -->
+        </div>
+
+        <footer
+            class="flex items-center justify-between gap-gutter-sm p-gutter-md border-t-2 border-charcoal-ink bg-parchment shrink-0">
+            <button type="button" onclick="openModal(&#39;stack&#39;)"
+                class="px-gutter-md py-gutter-xs bg-warm-cream text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT font-headline text-label-lg hover:bg-amber-gold/30 cursor-pointer">
+                <span data-design-text-token="label-lg">View Full Stack Board</span>
+            </button>
+            <button type="button" onclick="closeModal()"
+                class="px-gutter-lg py-gutter-xs bg-amber-gold text-charcoal-ink border-2 border-charcoal-ink rounded-DEFAULT font-headline text-label-lg shadow-[0_2px_0_#141414] cursor-pointer">
+                <span data-design-text-token="label-lg">Done</span>
+            </button>
+        </footer>
+    </dialog>
+
+    <script>
+        const PORTFOLIO_DATA = {
+            primaryFocus: [
+                "Backend AI Engineering",
+                "LLM Applications",
+                "Agentic AI",
+                "Machine Learning",
+                "API Development",
+                "AI Automation"
+            ],
+            experience: [
+                {
+                    id: "ayurai",
+                    title: "AyuRAI – AI-powered Healthcare Assistant",
+                    tag: "Flagship Project",
+                    stack: ["LangChain", "LangGraph", "RAG Pipelines", "MobileNetV3Large", "Backend APIs", "Database Integrations"],
+                    bullets: [
+                        "Developed an AI-driven healthcare assistant using LangChain and LangGraph.",
+                        "Implemented RAG pipelines, structured symptom extraction, and metadata-based retrieval.",
+                        "Integrated MobileNetV3Large for wound-image classification.",
+                        "Built backend APIs and database integrations."
+                    ]
+                },
+                {
+                    id: "agents",
+                    title: "AI Agent & Automation Systems",
+                    tag: "Agentic Systems",
+                    stack: ["LangGraph", "Tool Calling", "Structured Outputs", "API Integrations"],
+                    bullets: [
+                        "Developed LLM-powered agents with tool-calling capabilities.",
+                        "Designed multi-step workflows using LangGraph.",
+                        "Worked on structured outputs, API integrations, and automated information retrieval."
+                    ]
+                },
+                {
+                    id: "localllm",
+                    title: "Local LLM Experimentation",
+                    tag: "Local Inference",
+                    stack: ["Ollama", "Hugging Face", "GGUF Formats", "Model Customization"],
+                    bullets: [
+                        "Explored lightweight language models and local inference using Ollama.",
+                        "Worked with Hugging Face models, GGUF formats, and model customization."
+                    ]
+                }
+            ],
+            stackCategories: [
+                {
+                    id: "languages",
+                    title: "Programming Languages",
+                    items: [
+                        "Python – Advanced working knowledge; backend development, AI/ML, automation, API development, data processing, and scripting.",
+                        "SQL – Database queries, relational database management, schema design, and data operations.",
+                        "JavaScript – Frontend interactions, API integration, and web application development.",
+                        "HTML5 & CSS3 – Web structure, styling, and responsive UI development."
+                    ]
+                },
+                {
+                    id: "aiml",
+                    title: "AI & Machine Learning",
+                    items: [
+                        "Artificial Intelligence & Machine Learning",
+                        "Deep Learning and Neural Networks",
+                        "Natural Language Processing (NLP)",
+                        "Large Language Models (LLMs)",
+                        "Retrieval-Augmented Generation (RAG)",
+                        "LLM Fine-tuning and Model Customization",
+                        "Structured Data Extraction",
+                        "Computer Vision and Image Classification",
+                        "Embeddings and Semantic Search",
+                        "Prompt Engineering"
+                    ]
+                },
+                {
+                    id: "frameworks",
+                    title: "AI Frameworks & Libraries",
+                    items: [
+                        "LangChain", "LangGraph", "TensorFlow", "Keras", "PyTorch",
+                        "Scikit-learn", "Hugging Face Transformers", "Ultralytics YOLO",
+                        "OpenCV", "Pydantic", "Pandas", "NumPy"
+                    ]
+                },
+                {
+                    id: "backend",
+                    title: "Backend Development",
+                    items: [
+                        "Flask", "FastAPI", "REST API Development", "Python Backend Architecture",
+                        "Authentication & Authorization", "JWT-based Authentication",
+                        "API Integration", "Multi-user Application Development", "Serverless Backend Architecture"
+                    ]
+                },
+                {
+                    id: "agents",
+                    title: "AI Agents & LLM Orchestration",
+                    items: [
+                        "LangChain Agent Development", "LangGraph Workflow Orchestration",
+                        "Tool Calling and Function Calling", "Multi-step AI Workflows",
+                        "State Management", "Structured Output Generation",
+                        "Agentic RAG Systems", "LLM-powered Automation"
+                    ]
+                },
+                {
+                    id: "genai",
+                    title: "Generative AI & Local LLMs",
+                    items: [
+                        "Google Generative AI / Gemini API", "Ollama", "Local LLM Deployment",
+                        "GGUF Models", "Hugging Face Model Ecosystem", "Model Quantization",
+                        "Small Language Models (SLMs)", "LLM Inference and Optimization"
+                    ]
+                },
+                {
+                    id: "databases",
+                    title: "Databases & Vector Stores",
+                    items: [
+                        "PostgreSQL", "SQLite", "Supabase", "Pinecone", "ChromaDB",
+                        "Relational Database Design", "Vector Embeddings & Similarity Search", "Metadata Filtering"
+                    ]
+                },
+                {
+                    id: "frontend",
+                    title: "Frontend Development",
+                    items: [
+                        "HTML5", "CSS3", "JavaScript", "Jinja2 Templates",
+                        "Responsive Web Development", "Frontend–Backend Integration"
+                    ]
+                },
+                {
+                    id: "cloud",
+                    title: "Cloud, Deployment & Developer Tools",
+                    items: [
+                        "Vercel", "Google Colab", "Jupyter Notebook", "Git & GitHub",
+                        "Docker (working knowledge)", "Ollama", "Google APIs", "REST API Integration"
+                    ]
+                },
+                {
+                    id: "concepts",
+                    title: "Core Technical Concepts",
+                    items: [
+                        "Data Structures & Algorithms", "Object-Oriented Programming",
+                        "Backend System Design", "Database Management", "API Architecture",
+                        "Machine Learning Pipelines", "Model Training & Evaluation",
+                        "Authentication Systems", "Software Development & Debugging"
+                    ]
+                }
+            ]
+        };
+
+        const collectedFacts = new Map();
+        let toastTimer = null;
+
+        function showToast(title, body) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toastTitle").textContent = title;
+            document.getElementById("toastBody").textContent = body;
+            toast.classList.remove("hidden");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add("hidden"), 4200);
+        }
+
+        function collectCoin(btn, title, detail) {
+            if (!collectedFacts.has(title)) {
+                collectedFacts.set(title, detail);
+                document.getElementById("coinCounterText").textContent = `${collectedFacts.size}/6`;
+                btn.classList.remove("anim-coin");
+                btn.classList.add("opacity-40");
+            }
+            showToast(`Unlocked: ${title}`, detail);
+        }
+
+        function brewChai() {
+            showToast("Cutting Chai Ready", "Powered by Python, FastAPI, and late-night LangGraph debugging.");
+        }
+
+        function petCat() {
+            showToast("Byte says hi", "Byte guards the Vercel deployments and Docker containers on the brick steps.");
+        }
+
+        function renderChips(items) {
+            return `<div class="flex flex-wrap gap-2">${items.map(item =>
+                `<span class="inline-flex items-center px-3 py-1 bg-parchment text-charcoal-ink border-2 border-charcoal-ink rounded-full font-body text-label-sm">${item}</span>`
+            ).join("")}</div>`;
+        }
+
+        function renderCategoryCard(cat) {
+            return `
+        <article class="p-4 bg-parchment border-2 border-charcoal-ink rounded-md shadow-[3px_3px_0_#141414] flex flex-col gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-headline text-title-md text-charcoal-ink">${cat.title}</h3>
+            <span class="px-2 py-0.5 bg-amber-gold text-charcoal-ink border border-charcoal-ink rounded-full font-headline text-label-sm">${cat.items.length}</span>
+          </div>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-charcoal-ink list-disc pl-5">
+            ${cat.items.map(i => `<li>${i}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+        }
+
+        function renderProjectCard(proj) {
+            return `
+        <article class="p-4 bg-parchment border-2 border-charcoal-ink rounded-md shadow-[4px_4px_0_#141414] flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-headline text-headline-sm text-charcoal-ink">${proj.title}</h3>
+            <span class="px-2.5 py-0.5 bg-emerald-chai text-warm-cream border border-charcoal-ink rounded-full font-headline text-label-sm">${proj.tag}</span>
+          </div>
+          ${renderChips(proj.stack)}
+          <ul class="flex flex-col gap-1.5 font-body text-body-md text-charcoal-ink list-disc pl-5">
+            ${proj.bullets.map(b => `<li>${b}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+        }
+
+        let activeStackTab = "all";
+
+        function renderStackBoard(filterId = "all") {
+            activeStackTab = filterId;
+            const cats = filterId === "all"
+                ? PORTFOLIO_DATA.stackCategories
+                : PORTFOLIO_DATA.stackCategories.filter(c => c.id === filterId);
+
+            const filterBtns = [
+                `<button type="button" onclick="renderStackBoardModal('all')" class="px-3 py-1 rounded-full border-2 border-charcoal-ink font-headline text-label-sm cursor-pointer ${filterId === 'all' ? 'bg-amber-gold text-charcoal-ink' : 'bg-warm-cream text-charcoal-ink hover:bg-parchment'}">All (10)</button>`,
+                ...PORTFOLIO_DATA.stackCategories.map(c =>
+                    `<button type="button" onclick="renderStackBoardModal('${c.id}')" class="px-3 py-1 rounded-full border-2 border-charcoal-ink font-headline text-label-sm cursor-pointer ${filterId === c.id ? 'bg-amber-gold text-charcoal-ink' : 'bg-warm-cream text-charcoal-ink hover:bg-parchment'}">${c.title}</button>`
+                )
+            ].join("");
+
+            return `
+        <div class="flex flex-wrap gap-2 pb-3 border-b-2 border-charcoal-ink/20">${filterBtns}</div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${cats.map(renderCategoryCard).join("")}</div>
+      `;
+        }
+
+        function renderStackBoardModal(filterId) {
+            document.getElementById("modalBody").innerHTML = renderStackBoard(filterId);
+        }
+
+        function openModal(section) {
+            const modal = document.getElementById("hqModal");
+            const titleEl = document.getElementById("modalTitle");
+            const subEl = document.getElementById("modalSubtitle");
+            const bodyEl = document.getElementById("modalBody");
+
+            if (section === "stack") {
+                titleEl.textContent = "Tech Stack & Skills Board";
+                subEl.textContent = "Complete technical stack across 10 engineering domains.";
+                bodyEl.innerHTML = renderStackBoard("all");
+            } else if (section === "projects") {
+                titleEl.textContent = "Selected Technical Experience";
+                subEl.textContent = "Shipped AI assistants, multi-step agentic workflows, and local LLM systems.";
+                bodyEl.innerHTML = PORTFOLIO_DATA.experience.map(renderProjectCard).join("");
+            } else if (section === "ayurai") {
+                titleEl.textContent = "AyuRAI – AI-powered Healthcare Assistant";
+                subEl.textContent = "LangChain · LangGraph · RAG · MobileNetV3Large · Backend APIs";
+                bodyEl.innerHTML = renderProjectCard(PORTFOLIO_DATA.experience[0]);
+            } else if (section === "focus") {
+                titleEl.textContent = "Primary Technical Focus";
+                subEl.textContent = "Core engineering specialization & areas of impact.";
+                bodyEl.innerHTML = `
+          <div class="p-4 bg-parchment border-2 border-charcoal-ink rounded-md">
+            <h3 class="font-headline text-title-md mb-3">Focus Pillars</h3>
+            ${renderChips(PORTFOLIO_DATA.primaryFocus)}
+          </div>
+          ${PORTFOLIO_DATA.experience.map(renderProjectCard).join("")}
+        `;
+            } else if (section === "core") {
+                titleEl.textContent = "Core Concepts & Programming Languages";
+                subEl.textContent = "Foundational computer science, system design, and core languages.";
+                const langs = PORTFOLIO_DATA.stackCategories.find(c => c.id === "languages");
+                const concepts = PORTFOLIO_DATA.stackCategories.find(c => c.id === "concepts");
+                bodyEl.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${renderCategoryCard(langs)}${renderCategoryCard(concepts)}</div>`;
+            } else if (section === "agents" || section === "localllm") {
+                titleEl.textContent = "Agentic AI, Orchestration & Local LLMs";
+                subEl.textContent = "LangGraph workflows, tool calling, Gemini API, Ollama, and GGUF quantization.";
+                const agents = PORTFOLIO_DATA.stackCategories.find(c => c.id === "agents");
+                const genai = PORTFOLIO_DATA.stackCategories.find(c => c.id === "genai");
+                bodyEl.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${renderCategoryCard(agents)}${renderCategoryCard(genai)}</div>
+          ${renderProjectCard(PORTFOLIO_DATA.experience[1])}
+          ${renderProjectCard(PORTFOLIO_DATA.experience[2])}
+        `;
+            } else if (section === "backend" || section === "databases") {
+                titleEl.textContent = "Backend, AI Frameworks & Vector Vault";
+                subEl.textContent = "FastAPI, Flask, JWT Auth, PyTorch, Hugging Face, PostgreSQL, Pinecone & ChromaDB.";
+                const backend = PORTFOLIO_DATA.stackCategories.find(c => c.id === "backend");
+                const dbs = PORTFOLIO_DATA.stackCategories.find(c => c.id === "databases");
+                const frameworks = PORTFOLIO_DATA.stackCategories.find(c => c.id === "frameworks");
+                const aiml = PORTFOLIO_DATA.stackCategories.find(c => c.id === "aiml");
+                bodyEl.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${renderCategoryCard(backend)}${renderCategoryCard(dbs)}${renderCategoryCard(frameworks)}${renderCategoryCard(aiml)}</div>`;
+            } else if (section === "cloud") {
+                titleEl.textContent = "Frontend, Cloud & Developer Tools";
+                subEl.textContent = "Responsive web interfaces, Jinja2 templates, Vercel, Docker, and Git workflows.";
+                const frontend = PORTFOLIO_DATA.stackCategories.find(c => c.id === "frontend");
+                const cloud = PORTFOLIO_DATA.stackCategories.find(c => c.id === "cloud");
+                bodyEl.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${renderCategoryCard(frontend)}${renderCategoryCard(cloud)}</div>`;
+            } else if (section === "facts") {
+                titleEl.textContent = `Engineering Facts (${collectedFacts.size}/6)`;
+                subEl.textContent = "Click the glowing pixel coins around the HQ rooms to unlock all 6.";
+                if (collectedFacts.size === 0) {
+                    bodyEl.innerHTML = `<p class="font-body text-body-md text-charcoal-ink">No coins collected yet! Tap the golden pixel coins in the Chai Counter, Lounge, Studio, Steps, AyuRAI Lab, and Vector Vault.</p>`;
+                } else {
+                    bodyEl.innerHTML = Array.from(collectedFacts.entries()).map(([k, v]) => `
+            <div class="p-3 bg-parchment border-2 border-charcoal-ink rounded-md">
+              <p class="font-headline text-title-md text-charcoal-ink">${k}</p>
+              <p class="font-body text-body-sm text-charcoal-ink">${v}</p>
+            </div>
+          `).join("");
+                }
+            } else if (section === "guide") {
+                titleEl.textContent = "Welcome to AI Engineer HQ";
+                subEl.textContent = "A quick guide to exploring this interactive portfolio.";
+                bodyEl.innerHTML = `
+          <p class="font-body text-body-md text-charcoal-ink">Walk around the 6 rooms to inspect my technical stack and shipped projects:</p>
+          <ul class="list-disc pl-5 flex flex-col gap-1.5 font-body text-body-sm text-charcoal-ink">
+            <li><strong>Tech Stack Board (top wall):</strong> Browse all 10 skill categories with interactive filters.</li>
+            <li><strong>AyuRAI Lab &amp; Agent Studio:</strong> Inspect RAG pipelines, LangGraph workflows, MobileNetV3Large vision, and Ollama/GGUF experiments.</li>
+            <li><strong>6 Pixel Coins:</strong> Tap them around the rooms to unlock engineering highlights.</li>
+          </ul>
+        `;
+            }
+
+            if (typeof modal.showModal === "function") {
+                if (!modal.open) modal.showModal();
+            } else {
+                modal.setAttribute("open", "");
+            }
+        }
+
+        function closeModal() {
+            const modal = document.getElementById("hqModal");
+            if (typeof modal.close === "function" && modal.open) {
+                modal.close();
+            } else {
+                modal.removeAttribute("open");
+            }
+        }
+
+        document.getElementById("hqModal").addEventListener("click", (e) => {
+            if (e.target === e.currentTarget) closeModal();
+        });
+    </script>
+
+
+</body>
+
+</html>
