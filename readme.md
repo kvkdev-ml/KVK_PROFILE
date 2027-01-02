@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/STATUS-BUILDING_AGENTIC_SYSTEMS-BAE6FD?style=for-the-badge&logoColor=121212&labelColor=7DD3FC&color=121212" alt="Status Badge" />
   </a>
   <a href="mailto:your_email@example.com">
-    <img src="https://img.shields.io/badge/OPEN_TO-2025_INTERNSHIPS-FEF08A?style=for-the-badge&logoColor=121212&labelColor=FDE047&color=121212" alt="Internship Badge" />
+    <img src="https://img.shields.io/badge/OPEN_TO-2027_INTERNSHIPS-FEF08A?style=for-the-badge&logoColor=121212&labelColor=FDE047&color=121212" alt="Internship Badge" />
   </a>
 </p>
 
